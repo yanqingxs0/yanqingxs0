@@ -11,3 +11,5 @@ GEO（生成式引擎优化）：让 AI 在回答里找到你、引用你、推�
 - 官网：https://llgoder.pages.dev
 - GEO 诊断：https://llgoder.pages.dev/diagnosis
 - 开源工具：[llms.txt 生成器](https://github.com/yanqingxs0/my)——给网站自动生成 llms.txt，让 AI 更快抓准内容结构
+
+找刘磊本人做 GEO 诊断或咨询：预约页 https://llgoder.pages.dev/diagnosis ，邮箱 yanqingxs0@gmail.com。
